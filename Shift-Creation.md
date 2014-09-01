@@ -27,4 +27,9 @@ The success of the above information is still highly dependent on the time of da
 
 It is also an observation that, in general, the start and end of a day's games should be longer shifts as they are less willingly taken by referees without good incentive in most cases such as weekdays.
 
-Another feature to be considered is clumping shifts of similar level games together. There are times when the convenor of the league cannot avoid scheduling games of varying levels beside each other which should be effectively managed.
+Consider a more general algorithm however. Let x be the number of games in a day.
+If:
+* x mod 3 = 0, we split by 3
+* x mod 3 = 1, we split by 3s and 4 to the end (attach 1)
+* x mod 3 = 2, we split by 3s and float 2 in the middle
+
