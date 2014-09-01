@@ -14,4 +14,6 @@ Each of the aforementioned levels are assigned as follows for a required referee
 
 Certain teams that are difficult to manage can shift over the boundaries and be considered a higher difficulty level. This is monitored as reports are received over the course of the season about problems etc.
 
+Since there are not usually many reports of _difficult_ teams, we will store them seperately so the system can recognise everyone else as the default norm.
+
 New referees are given a grade of 3 at the start of the season. This is adjusted accordingly after assessments. Returning referees are placed at minimum on a grade of 4. Senior referees are considered to be those who have the capability to instruct and are often graded at 7-8.
