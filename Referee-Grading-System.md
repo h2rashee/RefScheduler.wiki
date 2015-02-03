@@ -12,8 +12,8 @@ Each of the aforementioned levels are assigned as follows for a required referee
 * Advanced (5 - Normal, 6 - Difficult)
 * All-Star (7 - Normal, 8 - Difficult)
 
-Certain teams that are difficult to manage can shift over the boundaries and be considered a higher difficulty level. This is monitored as reports are received over the course of the season about problems etc.
+Certain teams that are difficult to manage can shift over the boundaries and be considered a higher difficulty level. This is monitored as reports are received over the course of the season about incidents. If the entire season is scheduled at once, this feature will not likely be very useful.
 
 Since there are not usually many reports of _difficult_ teams, we will store them seperately so the system can recognise everyone else as the default norm.
 
-New referees are given a grade of 3 at the start of the season. This is adjusted accordingly after assessments. Returning referees are placed at minimum on a grade of 4. Senior referees are considered to be those who have the capability to instruct and are often graded at 7-8.
+New referees are given a grade of 3 at the start of the season. This is adjusted accordingly after assessments. Returning referees are placed at minimum on a grade of 4. Senior referees are considered to be those who have the capability to instruct/assess and are often graded at 7-8.

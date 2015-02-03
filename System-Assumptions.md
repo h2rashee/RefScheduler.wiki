@@ -4,4 +4,4 @@ This page will outline any assumptions made by the system for appointments that 
 
 * All games last for a one hour timeslot.
 
-* Dilute the team ratings so it can be specified instead of hard-coded from 1-8 for B/I/A/S.
+* Team ratings have been simplified in rating from 1-8.
